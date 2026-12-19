@@ -10,6 +10,8 @@ jobs:
     steps:
       # v4.2.2
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
 
       # v4.2.3
       - uses: actions/cache@5a3ec84eff668545956fd18022155c47e93e2684
